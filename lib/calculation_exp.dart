@@ -31,6 +31,15 @@ void add(int n1, int n2){
   print(sum);
 }
 
+void add3(int n1, int n2, int n3){
+  print(n1+n2+n3);
+}
+
+
+void addStr(String str1, String str2){
+  print("$str1$str2");
+}
+
 ///1. Add two nos with creating function
 ///2. Add 3 nos with creating function
 ///3. Add 2 Strings with creating function
