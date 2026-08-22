@@ -53,6 +53,9 @@ int getValue() => int.parse(getStrValue());
 String getStrValue() => stdin.readLineSync()!;
 
 
+double getDoubleValue() => double.parse(stdin.readLineSync()!);
+
+
 
 
 
