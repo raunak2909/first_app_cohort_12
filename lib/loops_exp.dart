@@ -5,6 +5,11 @@ import 'package:first_app_cohort_12/task_1.dart';
 
 void main(){
 
+  int? n;
+
+  n = 10;
+  print((n ?? 0)*10);
+
   ///0..10 = 11
   ///10..0
   /*for(int i = 170; i >= 150; i--){
@@ -105,7 +110,7 @@ void main(){
 
   /// 4, 9, 16, 25
 
-  print("Enter any no to check if it is a Perfect square or not: ");
+  /*print("Enter any no to check if it is a Perfect square or not: ");
 
   int n = int.parse(stdin.readLineSync()!); //"56" -> 56
 
@@ -117,6 +122,6 @@ void main(){
     print("It is a Perfect Square");
   } else {
     print("It is not a Perfect Square");
-  }
+  }*/
 
 }
