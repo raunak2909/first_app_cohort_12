@@ -104,3 +104,4 @@ void main(){
 /// 13. Check if the given no is a Palindrome or not. (loop)
 /// 14. Print the factorial of any given no. (loop, function)
 /// 15. Print the fibonacci series of any given no. (loop, function)
+/// 0,1,1,2,3,5,8,13,21...

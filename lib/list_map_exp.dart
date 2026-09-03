@@ -1,6 +1,14 @@
+
+
+List<Map<String, dynamic>> mStuDetail = [];
+
 void main(){
 
-  List<Map<String, dynamic>> mStuDetail = [
+  int a;
+
+
+
+  mStuDetail = [
     {
       "name" : "Raghav",
       "rollNo" : "48756",
@@ -113,6 +121,11 @@ void main(){
   }
 
 }
+
+/*void myFunc(){
+  a = 11;
+
+}*/
 
 /// 1. Get the average marks of all students.
 /// 2. Get the percentage of all students.
