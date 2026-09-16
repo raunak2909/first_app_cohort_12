@@ -11,12 +11,12 @@ class BankAcc{
     return _amt;
   }
 
-  /*///setter
+  ///setter
   set amt(num value){
     if(value>0){
       _amt = value;
     }
-  }*/
+  }
 
   deposit(num depositValue){
     _amt += depositValue;

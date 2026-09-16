@@ -1,7 +1,5 @@
 import 'dart:io';
 
-import 'package:first_app_cohort_12/calculation_exp.dart';
-
 void main(){
 
   /*print("Enter no1: ");

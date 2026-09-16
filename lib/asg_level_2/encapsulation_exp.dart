@@ -8,8 +8,6 @@ void main(){
   acc.deposit(70000);
   acc.withDraw(74000);
   print(acc.amt);
-
-
 }
 
 
